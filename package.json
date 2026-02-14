@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "sqlite3": "^5.1.7",
+    "uuid": "^13.0.0"
+  },
+  "name": "dropbox-clone",
+  "version": "1.0.0",
+  "description": "L2 Week 3 Project",
+  "main": "db.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jp-bmn/dropbox-clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jp-bmn/dropbox-clone/issues"
+  },
+  "homepage": "https://github.com/jp-bmn/dropbox-clone#readme"
+}
